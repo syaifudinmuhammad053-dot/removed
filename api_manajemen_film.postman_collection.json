@@ -1,0 +1,27 @@
+{
+	"info": {
+		"_postman_id": "fd5eebcc-95c3-425a-8877-2b4ba4a53e4f",
+		"name": "api_manajemen_film",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "48009298",
+		"_collection_link": "https://syaifudinmuhammad053-1683015.postman.co/workspace/Muhammad-Syaifudin's-Workspace~86fa3516-7572-4452-8869-a6913bfb0efb/collection/48009298-fd5eebcc-95c3-425a-8877-2b4ba4a53e4f?action=share&source=collection_link&creator=48009298"
+	},
+	"item": [
+		{
+			"name": "film",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "directory",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	]
+}
